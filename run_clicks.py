@@ -85,4 +85,5 @@ async def main():
         for err in errors[:5]:
             print(" -", err)
 
-await main()
+if __name__ == "__main__":
+    asyncio.run(main())
